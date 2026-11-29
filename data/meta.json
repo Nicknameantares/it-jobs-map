@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T11:57Z",
+ "updated": "2026-11-29T12:09Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -11,70 +11,68 @@
   "yandex": {
    "ok": true,
    "n": 280,
-   "sec": 12.2,
+   "sec": 12.4,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2111,
-   "sec": 64.3,
+   "n": 2080,
+   "sec": 70.3,
    "link": 200,
    "final": "https://rabota.sber.ru/search/starshiy-klientskiy-menedzher-4589311/"
   },
   "vk": {
    "ok": true,
    "n": 211,
-   "sec": 7.7,
+   "sec": 8.6,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55285/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 8.5,
+   "sec": 10.4,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 2158,
-   "sec": 42.0,
+   "n": 2154,
+   "sec": 42.3,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/56638256770540833"
+   "final": "https://job.mts.ru/vacancy/719521117223518301"
   },
   "tbank": {
    "ok": true,
    "n": 405,
-   "sec": 117.7,
+   "sec": 123.8,
    "link": 200,
-   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/01a08676-5dfb-7b0b-b849-894b86caf0ad/"
+   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/e4fd2707-ff0a-4d94-802d-3e3c3d75cd8a/"
   },
   "alfa": {
-   "ok": true,
-   "n": 2119,
-   "sec": 45.2,
-   "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/moskva/remote-job/rukovoditel-tsifrovogo-produkta-(produktyi-vnutri-alfa-id)_40061"
+   "ok": false,
+   "error": "URLError(TimeoutError('timed out'))",
+   "stale_from": "2026-11-28T11:57Z"
   },
   "tochka": {
    "ok": true,
    "n": 29,
-   "sec": 3.3,
+   "sec": 4.7,
    "link": 200,
-   "final": "https://hr.tochka.com/vacancies/catalog/menedzher-po-prodazham-zakupok-iz-za-rubezha/"
+   "final": "https://hr.tochka.com/vacancies/catalog/data-analytics/"
   },
   "rwb": {
    "ok": true,
-   "n": 324,
-   "sec": 7.4,
+   "n": 325,
+   "sec": 9.5,
    "link": 200,
    "final": "https://career.rwb.ru/vacancies/39514"
   },
   "x5": {
    "ok": true,
    "n": 568,
-   "sec": 6.1,
+   "sec": 6.8,
    "link": 200,
    "final": "https://rabota.x5.ru/vacancies/ce46c14d-3f20-4f66-af8b-d11e8e640b32"
   },
@@ -101,7 +99,7 @@
   "kaspersky": {
    "ok": true,
    "n": 63,
-   "sec": 17.4,
+   "sec": 18.8,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/25983"
@@ -109,7 +107,7 @@
   "gis": {
    "ok": true,
    "n": 92,
-   "sec": 102.6,
+   "sec": 102.4,
    "mode": "render",
    "link": 200,
    "final": "https://job.2gis.ru/vacancies/analytics/712"
@@ -117,7 +115,7 @@
   "megafon": {
    "ok": true,
    "n": 302,
-   "sec": 216.7,
+   "sec": 233.2,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/moskva/it-reshenia/inzhener-tehnicheskoj-podderzhki-4856"
@@ -125,7 +123,7 @@
   "kontur": {
    "ok": true,
    "n": 38,
-   "sec": 9.7,
+   "sec": 10.0,
    "mode": "render",
    "link": 307
   }

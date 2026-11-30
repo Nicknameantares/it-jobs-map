@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:09Z",
+ "updated": "2026-11-30T13:53Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,22 +10,22 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 280,
-   "sec": 12.4,
+   "n": 290,
+   "sec": 15.7,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2080,
-   "sec": 70.3,
+   "n": 2082,
+   "sec": 65.9,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/starshiy-klientskiy-menedzher-4589311/"
+   "final": "https://rabota.sber.ru/search/ekspert-po-metodologii-alm-riskov-4568920/"
   },
   "vk": {
    "ok": true,
-   "n": 211,
-   "sec": 8.6,
+   "n": 209,
+   "sec": 9.1,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55285/"
   },
@@ -38,84 +38,86 @@
   },
   "mts": {
    "ok": true,
-   "n": 2154,
-   "sec": 42.3,
+   "n": 2043,
+   "sec": 44.2,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/719521117223518301"
+   "final": "https://job.mts.ru/vacancy/699979393568607424"
   },
   "tbank": {
    "ok": true,
-   "n": 405,
-   "sec": 123.8,
+   "n": 411,
+   "sec": 161.3,
    "link": 200,
    "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/e4fd2707-ff0a-4d94-802d-3e3c3d75cd8a/"
   },
   "alfa": {
-   "ok": false,
-   "error": "URLError(TimeoutError('timed out'))",
-   "stale_from": "2026-11-28T11:57Z"
+   "ok": true,
+   "n": 2115,
+   "sec": 53.8,
+   "link": 200,
+   "final": "https://job.alfabank.ru/vacancies/moskva/central-office/portfelnyii-risk-menedzher-(roznitsa)_40077"
   },
   "tochka": {
    "ok": true,
-   "n": 29,
-   "sec": 4.7,
+   "n": 28,
+   "sec": 4.6,
    "link": 200,
    "final": "https://hr.tochka.com/vacancies/catalog/data-analytics/"
   },
   "rwb": {
    "ok": true,
-   "n": 325,
-   "sec": 9.5,
+   "n": 315,
+   "sec": 10.2,
    "link": 200,
-   "final": "https://career.rwb.ru/vacancies/39514"
+   "final": "https://career.rwb.ru/vacancies/41008"
   },
   "x5": {
    "ok": true,
-   "n": 568,
-   "sec": 6.8,
+   "n": 566,
+   "sec": 7.4,
    "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/ce46c14d-3f20-4f66-af8b-d11e8e640b32"
+   "final": "https://rabota.x5.ru/vacancies/70888132-8778-4019-ad61-5e07cadb01c0"
   },
   "lamoda": {
    "ok": true,
-   "n": 142,
+   "n": 139,
    "sec": 3.2,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/moskva/bukhgalter-na-uchastok-ved--3421"
+   "final": "https://job.lamoda.ru/vacancies/murmansk/prodavets-konsultant-murmansk-moll--3622"
   },
   "lanit": {
    "ok": true,
    "n": 20,
-   "sec": 1.3,
+   "sec": 1.5,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3843"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 9.3,
+   "sec": 9.5,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
-   "n": 63,
-   "sec": 18.8,
+   "n": 61,
+   "sec": 18.9,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/25983"
   },
   "gis": {
    "ok": true,
-   "n": 92,
-   "sec": 102.4,
+   "n": 82,
+   "sec": 103.0,
    "mode": "render",
    "link": 200,
-   "final": "https://job.2gis.ru/vacancies/analytics/712"
+   "final": "https://job.2gis.ru/vacancies/marketing/715"
   },
   "megafon": {
    "ok": true,
    "n": 302,
-   "sec": 233.2,
+   "sec": 217.3,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/moskva/it-reshenia/inzhener-tehnicheskoj-podderzhki-4856"
@@ -123,7 +125,7 @@
   "kontur": {
    "ok": true,
    "n": 38,
-   "sec": 10.0,
+   "sec": 10.9,
    "mode": "render",
    "link": 307
   }

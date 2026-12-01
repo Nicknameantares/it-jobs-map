@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:53Z",
+ "updated": "2026-12-01T21:18Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,122 +10,122 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 290,
-   "sec": 15.7,
+   "n": 309,
+   "sec": 18.3,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2082,
-   "sec": 65.9,
+   "n": 2141,
+   "sec": 107.8,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/ekspert-po-metodologii-alm-riskov-4568920/"
+   "final": "https://rabota.sber.ru/search/frontend-razrabotchik-v-komandu-smartprofile-4580441/"
   },
   "vk": {
    "ok": true,
-   "n": 209,
-   "sec": 9.1,
+   "n": 204,
+   "sec": 15.5,
    "link": 200,
-   "final": "https://team.vk.company/vacancy/55285/"
+   "final": "https://team.vk.company/vacancy/55810/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 10.4,
+   "sec": 19.9,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 2043,
-   "sec": 44.2,
+   "n": 2046,
+   "sec": 47.7,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/699979393568607424"
+   "final": "https://job.mts.ru/vacancy/693851976001126478"
   },
   "tbank": {
    "ok": true,
-   "n": 411,
-   "sec": 161.3,
+   "n": 434,
+   "sec": 160.5,
    "link": 200,
-   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/e4fd2707-ff0a-4d94-802d-3e3c3d75cd8a/"
+   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/01a08676-5dfb-7b0b-b849-894b86caf0ad/"
   },
   "alfa": {
    "ok": true,
-   "n": 2115,
-   "sec": 53.8,
+   "n": 2099,
+   "sec": 76.7,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/moskva/central-office/portfelnyii-risk-menedzher-(roznitsa)_40077"
+   "final": "https://job.alfabank.ru/vacancies/moskva/central-office/menedzher-po-klientskomu-opyitu-i-razvitiiu-interfeisov_40100"
   },
   "tochka": {
    "ok": true,
-   "n": 28,
-   "sec": 4.6,
+   "n": 29,
+   "sec": 5.2,
    "link": 200,
-   "final": "https://hr.tochka.com/vacancies/catalog/data-analytics/"
+   "final": "https://hr.tochka.com/vacancies/catalog/starshijj-brend-menedzher/"
   },
   "rwb": {
    "ok": true,
-   "n": 315,
-   "sec": 10.2,
+   "n": 307,
+   "sec": 12.1,
    "link": 200,
-   "final": "https://career.rwb.ru/vacancies/41008"
+   "final": "https://career.rwb.ru/vacancies/41412"
   },
   "x5": {
    "ok": true,
-   "n": 566,
-   "sec": 7.4,
+   "n": 577,
+   "sec": 9.4,
    "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/70888132-8778-4019-ad61-5e07cadb01c0"
+   "final": "https://rabota.x5.ru/vacancies/c138b6ab-262c-4aaa-8d1a-2d4a66b154ae"
   },
   "lamoda": {
    "ok": true,
-   "n": 139,
-   "sec": 3.2,
+   "n": 142,
+   "sec": 3.6,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/murmansk/prodavets-konsultant-murmansk-moll--3622"
+   "final": "https://job.lamoda.ru/vacancies/moskva/vacancy--3631"
   },
   "lanit": {
    "ok": true,
    "n": 20,
-   "sec": 1.5,
+   "sec": 1.9,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3843"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 9.5,
+   "sec": 10.6,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
    "n": 61,
-   "sec": 18.9,
+   "sec": 18.7,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/25983"
   },
   "gis": {
    "ok": true,
-   "n": 82,
-   "sec": 103.0,
+   "n": 76,
+   "sec": 103.2,
    "mode": "render",
    "link": 200,
    "final": "https://job.2gis.ru/vacancies/marketing/715"
   },
   "megafon": {
    "ok": true,
-   "n": 302,
-   "sec": 217.3,
+   "n": 298,
+   "sec": 244.4,
    "mode": "render",
    "link": 200,
-   "final": "https://job.megafon.ru/vacancy/moskva/it-reshenia/inzhener-tehnicheskoj-podderzhki-4856"
+   "final": "https://job.megafon.ru/vacancy/moskva/it-reshenia/sistemnyj-analitik-4857"
   },
   "kontur": {
    "ok": true,
-   "n": 38,
-   "sec": 10.9,
+   "n": 37,
+   "sec": 11.9,
    "mode": "render",
    "link": 307
   }

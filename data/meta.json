@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:18Z",
+ "updated": "2026-12-03T02:32Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,87 +10,86 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 309,
-   "sec": 18.3,
+   "n": 314,
+   "sec": 18.8,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2141,
-   "sec": 107.8,
+   "n": 2190,
+   "sec": 110.5,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/frontend-razrabotchik-v-komandu-smartprofile-4580441/"
+   "final": "https://rabota.sber.ru/search/voditel-mehanik-4590514/"
   },
   "vk": {
    "ok": true,
-   "n": 204,
-   "sec": 15.5,
+   "n": 207,
+   "sec": 9.5,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55810/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 19.9,
+   "sec": 14.8,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
    "n": 2046,
-   "sec": 47.7,
+   "sec": 46.5,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/693851976001126478"
+   "final": "https://job.mts.ru/vacancy/730045456117137528"
   },
   "tbank": {
    "ok": true,
-   "n": 434,
-   "sec": 160.5,
+   "n": 404,
+   "sec": 210.1,
    "link": 200,
    "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/01a08676-5dfb-7b0b-b849-894b86caf0ad/"
   },
   "alfa": {
    "ok": true,
-   "n": 2099,
-   "sec": 76.7,
+   "n": 2091,
+   "sec": 63.1,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/moskva/central-office/menedzher-po-klientskomu-opyitu-i-razvitiiu-interfeisov_40100"
+   "final": "https://job.alfabank.ru/vacancies/moskva/client-service/spetsialist-po-rabote-s-premialnyimi-klientami-v-otdelenii-banka_17860"
   },
   "tochka": {
    "ok": true,
    "n": 29,
-   "sec": 5.2,
+   "sec": 5.4,
    "link": 200,
    "final": "https://hr.tochka.com/vacancies/catalog/starshijj-brend-menedzher/"
   },
   "rwb": {
    "ok": true,
-   "n": 307,
-   "sec": 12.1,
-   "link": 200,
-   "final": "https://career.rwb.ru/vacancies/41412"
+   "n": 303,
+   "sec": 11.6,
+   "link": 498
   },
   "x5": {
    "ok": true,
-   "n": 577,
-   "sec": 9.4,
+   "n": 600,
+   "sec": 10.0,
    "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/c138b6ab-262c-4aaa-8d1a-2d4a66b154ae"
+   "final": "https://rabota.x5.ru/vacancies/2610a5c1-0199-49b5-8f87-1f5d867130e3"
   },
   "lamoda": {
    "ok": true,
    "n": 142,
-   "sec": 3.6,
+   "sec": 4.0,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/moskva/vacancy--3631"
+   "final": "https://job.lamoda.ru/vacancies/moskva/big-data-engineer--3633"
   },
   "lanit": {
    "ok": true,
    "n": 20,
    "sec": 1.9,
    "link": 200,
-   "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3843"
+   "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3806"
   },
   "avito": {
    "ok": true,
@@ -100,8 +99,8 @@
   },
   "kaspersky": {
    "ok": true,
-   "n": 61,
-   "sec": 18.7,
+   "n": 59,
+   "sec": 18.9,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/25983"
@@ -109,23 +108,23 @@
   "gis": {
    "ok": true,
    "n": 76,
-   "sec": 103.2,
+   "sec": 103.4,
    "mode": "render",
    "link": 200,
-   "final": "https://job.2gis.ru/vacancies/marketing/715"
+   "final": "https://job.2gis.ru/vacancies/hr_administration/750"
   },
   "megafon": {
    "ok": true,
-   "n": 298,
-   "sec": 244.4,
+   "n": 302,
+   "sec": 253.2,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/moskva/it-reshenia/sistemnyj-analitik-4857"
   },
   "kontur": {
    "ok": true,
-   "n": 37,
-   "sec": 11.9,
+   "n": 36,
+   "sec": 11.7,
    "mode": "render",
    "link": 307
   }

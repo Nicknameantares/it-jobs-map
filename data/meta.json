@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:31Z",
+ "updated": "2026-12-05T12:13Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,121 +10,123 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 307,
-   "sec": 19.5,
+   "n": 308,
+   "sec": 18.8,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2149,
-   "sec": 88.9,
+   "n": 2171,
+   "sec": 93.9,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/menedzher-po-prodazhe-zarplatnyh-proektov-4586939/"
+   "final": "https://rabota.sber.ru/search/veduschiy-sistemnyy-analitik-hr-platforma-pul-s-4591145/"
   },
   "vk": {
    "ok": true,
    "n": 207,
-   "sec": 8.7,
+   "sec": 10.2,
    "link": 200,
-   "final": "https://team.vk.company/vacancy/55810/"
+   "final": "https://team.vk.company/vacancy/55285/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 11.7,
+   "sec": 14.8,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 2031,
-   "sec": 45.8,
+   "n": 2026,
+   "sec": 51.2,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/722359826952224873"
+   "final": "https://job.mts.ru/vacancy/734681009232019573"
   },
   "tbank": {
    "ok": true,
-   "n": 385,
-   "sec": 117.1,
+   "n": 398,
+   "sec": 282.6,
    "link": 200,
-   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/e4fd2707-ff0a-4d94-802d-3e3c3d75cd8a/"
+   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/1799d202-b5ce-4751-aa80-80ecfb938602/"
   },
   "alfa": {
    "ok": true,
-   "n": 2078,
-   "sec": 57.9,
+   "n": 2081,
+   "sec": 65.7,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/petropavlovsk-kamchatskii/central-office/rukovoditel-universalnogo-dopolnitelnogo-ofisa_40140"
+   "final": "https://job.alfabank.ru/vacancies/sankt-peterburg/client-service/menedzher-po-rabote-s-iuridicheskimi-litsami-(do-_spb-kamennoostrovskii_)_40159"
   },
   "tochka": {
    "ok": true,
-   "n": 28,
-   "sec": 5.1,
+   "n": 27,
+   "sec": 5.3,
    "link": 200,
    "final": "https://hr.tochka.com/vacancies/catalog/specialist-po-uderzhaniju-i-rotacii/"
   },
   "rwb": {
    "ok": true,
-   "n": 301,
-   "sec": 9.0,
+   "n": 326,
+   "sec": 12.7,
    "link": 498
   },
   "x5": {
    "ok": true,
-   "n": 558,
-   "sec": 7.5,
+   "n": 551,
+   "sec": 8.6,
    "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/a900cd4a-5979-4b4a-bc74-7961d4304f41"
+   "final": "https://rabota.x5.ru/vacancies/54a218c9-b953-4aa4-9e97-2c64fe649eb9"
   },
   "lamoda": {
    "ok": true,
-   "n": 145,
+   "n": 146,
    "sec": 3.6,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/kazan/hr-biznes-partner--3639"
+   "final": "https://job.lamoda.ru/vacancies/moskva/spetsialist-po-mezhdunarodnoy-logistike--3643"
   },
   "lanit": {
    "ok": true,
-   "n": 19,
-   "sec": 1.6,
+   "n": 20,
+   "sec": 1.7,
    "link": 200,
-   "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3846"
+   "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3847"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 10.0,
+   "sec": 10.9,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
    "n": 54,
-   "sec": 19.2,
+   "sec": 18.9,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/25983"
   },
   "gis": {
    "ok": true,
-   "n": 73,
-   "sec": 102.1,
+   "n": 72,
+   "sec": 103.8,
    "mode": "render",
    "link": 200,
-   "final": "https://job.2gis.ru/vacancies/development/751"
+   "final": "https://job.2gis.ru/vacancies/project_management/753"
   },
   "megafon": {
    "ok": true,
-   "n": 300,
-   "sec": 219.1,
+   "n": 295,
+   "sec": 228.1,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/moskva/biznes-napravlenia/analitik-klientskogo-opyta-4860"
   },
   "kontur": {
-   "ok": false,
-   "error": "TimeoutError('Page.goto: Timeout 60000ms exceeded.\\nCall log:\\nnavigating to \"https://kontur.ru/career/vacancies\", waiting until \"domcontentloaded\"\\n')",
-   "stale_from": "2026-12-03T02:32Z"
+   "ok": true,
+   "n": 40,
+   "sec": 11.4,
+   "mode": "render",
+   "link": 307
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:13Z",
+ "updated": "2026-12-06T12:07Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -11,96 +11,96 @@
   "yandex": {
    "ok": true,
    "n": 308,
-   "sec": 18.8,
+   "sec": 16.1,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2171,
-   "sec": 93.9,
+   "n": 2140,
+   "sec": 74.9,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/veduschiy-sistemnyy-analitik-hr-platforma-pul-s-4591145/"
+   "final": "https://rabota.sber.ru/search/yurist-po-osuschestvleniyu-pravovogo-soprovozhdeniya-v-ramkah-programmy-cifrovye-valyuty-4589693/"
   },
   "vk": {
    "ok": true,
    "n": 207,
-   "sec": 10.2,
+   "sec": 9.7,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55285/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 14.8,
+   "sec": 12.0,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
    "n": 2026,
-   "sec": 51.2,
+   "sec": 44.7,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/734681009232019573"
+   "final": "https://job.mts.ru/vacancy/506844733251780696"
   },
   "tbank": {
    "ok": true,
    "n": 398,
-   "sec": 282.6,
+   "sec": 119.5,
    "link": 200,
-   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/1799d202-b5ce-4751-aa80-80ecfb938602/"
+   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/e4fd2707-ff0a-4d94-802d-3e3c3d75cd8a/"
   },
   "alfa": {
    "ok": true,
    "n": 2081,
-   "sec": 65.7,
+   "sec": 50.7,
    "link": 200,
    "final": "https://job.alfabank.ru/vacancies/sankt-peterburg/client-service/menedzher-po-rabote-s-iuridicheskimi-litsami-(do-_spb-kamennoostrovskii_)_40159"
   },
   "tochka": {
    "ok": true,
    "n": 27,
-   "sec": 5.3,
+   "sec": 4.1,
    "link": 200,
    "final": "https://hr.tochka.com/vacancies/catalog/specialist-po-uderzhaniju-i-rotacii/"
   },
   "rwb": {
    "ok": true,
    "n": 326,
-   "sec": 12.7,
+   "sec": 10.2,
    "link": 498
   },
   "x5": {
    "ok": true,
-   "n": 551,
-   "sec": 8.6,
+   "n": 554,
+   "sec": 8.1,
    "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/54a218c9-b953-4aa4-9e97-2c64fe649eb9"
+   "final": "https://rabota.x5.ru/vacancies/e8f0fcb5-a759-40fe-a990-bcc5b9969628"
   },
   "lamoda": {
    "ok": true,
    "n": 146,
-   "sec": 3.6,
+   "sec": 3.3,
    "link": 200,
    "final": "https://job.lamoda.ru/vacancies/moskva/spetsialist-po-mezhdunarodnoy-logistike--3643"
   },
   "lanit": {
    "ok": true,
    "n": 20,
-   "sec": 1.7,
+   "sec": 1.5,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3847"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 10.9,
+   "sec": 9.7,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
    "n": 54,
-   "sec": 18.9,
+   "sec": 18.2,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/25983"
@@ -108,7 +108,7 @@
   "gis": {
    "ok": true,
    "n": 72,
-   "sec": 103.8,
+   "sec": 103.2,
    "mode": "render",
    "link": 200,
    "final": "https://job.2gis.ru/vacancies/project_management/753"
@@ -116,7 +116,7 @@
   "megafon": {
    "ok": true,
    "n": 295,
-   "sec": 228.1,
+   "sec": 244.5,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/moskva/biznes-napravlenia/analitik-klientskogo-opyta-4860"
@@ -124,7 +124,7 @@
   "kontur": {
    "ok": true,
    "n": 40,
-   "sec": 11.4,
+   "sec": 11.0,
    "mode": "render",
    "link": 307
   }

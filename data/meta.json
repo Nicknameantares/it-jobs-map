@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:23Z",
+ "updated": "2026-12-11T19:48Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,123 +10,121 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 303,
-   "sec": 15.3,
+   "n": 293,
+   "sec": 19.6,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2175,
-   "sec": 70.9,
+   "n": 2152,
+   "sec": 107.1,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/glavnyy-ekonomist-otdela-upravleniya-dostatochnost-yu-kapitala-4580587/"
+   "final": "https://rabota.sber.ru/search/starshiy-voditel-inkassator-4592263/"
   },
   "vk": {
    "ok": true,
-   "n": 211,
-   "sec": 10.3,
+   "n": 210,
+   "sec": 8.2,
    "link": 200,
-   "final": "https://team.vk.company/vacancy/55285/"
+   "final": "https://team.vk.company/vacancy/55456/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 12.5,
+   "sec": 11.7,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 1841,
-   "sec": 40.8,
+   "n": 1809,
+   "sec": 39.3,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/437576019377913930"
+   "final": "https://job.mts.ru/vacancy/719506009734774863"
   },
   "tbank": {
    "ok": true,
-   "n": 303,
-   "sec": 96.5,
+   "n": 339,
+   "sec": 103.8,
    "link": 200,
    "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/01a08676-5dfb-7b0b-b849-894b86caf0ad/"
   },
   "alfa": {
    "ok": true,
-   "n": 2040,
-   "sec": 59.4,
+   "n": 2031,
+   "sec": 65.8,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/ufa/central-office/starshii-operatsionno-kassovyii-rabotnik_40245"
+   "final": "https://job.alfabank.ru/vacancies/voronezh/central-office/rukovoditel-ekspertnoi-podderzhki-prodazh-seti_40256"
   },
   "tochka": {
    "ok": true,
-   "n": 24,
-   "sec": 4.8,
+   "n": 22,
+   "sec": 5.3,
    "link": 200,
    "final": "https://hr.tochka.com/vacancies/catalog/specialist-po-uderzhaniju-i-rotacii/"
   },
   "rwb": {
    "ok": true,
-   "n": 331,
-   "sec": 10.0,
+   "n": 325,
+   "sec": 8.8,
    "link": 498
   },
   "x5": {
    "ok": true,
-   "n": 565,
-   "sec": 7.7,
+   "n": 557,
+   "sec": 7.4,
    "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/4d17f64e-1d4e-4e11-bd25-b11d5ab331b8"
+   "final": "https://rabota.x5.ru/vacancies/40a6d1f1-7df7-43b9-adbe-472a3b2206f5"
   },
   "lamoda": {
    "ok": true,
-   "n": 157,
-   "sec": 3.3,
+   "n": 158,
+   "sec": 3.6,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/moskva/sistemniy-administrator-rts-bykovo--3666"
+   "final": "https://job.lamoda.ru/vacancies/moskva/starshiy-konsultant-1-s-zup--3673"
   },
   "lanit": {
    "ok": true,
-   "n": 19,
-   "sec": 1.5,
+   "n": 18,
+   "sec": 1.6,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3847"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 9.7,
+   "sec": 10.3,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
-   "n": 56,
-   "sec": 18.1,
+   "n": 47,
+   "sec": 16.5,
    "mode": "render",
    "link": 200,
-   "final": "https://careers.kaspersky.ru/vacancy/26038"
+   "final": "https://careers.kaspersky.ru/vacancy/24785"
   },
   "gis": {
    "ok": true,
    "n": 70,
-   "sec": 103.4,
+   "sec": 102.2,
    "mode": "render",
    "link": 200,
-   "final": "https://job.2gis.ru/vacancies/infrastructure_administration/758"
+   "final": "https://job.2gis.ru/vacancies/saless/760"
   },
   "megafon": {
    "ok": true,
-   "n": 293,
-   "sec": 244.2,
+   "n": 296,
+   "sec": 262.8,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/kemerovo/biznes-napravlenia/menedzher-po-klientskomu-servisu-4865"
   },
   "kontur": {
-   "ok": true,
-   "n": 41,
-   "sec": 10.5,
-   "mode": "render",
-   "link": 307
+   "ok": false,
+   "error": "TimeoutError('Page.goto: Timeout 60000ms exceeded.\\nCall log:\\nnavigating to \"https://kontur.ru/career/vacancies\", waiting until \"domcontentloaded\"\\n')",
+   "stale_from": "2026-12-10T18:23Z"
   }
  }
 }

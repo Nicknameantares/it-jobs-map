@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:28Z",
+ "updated": "2026-12-13T17:56Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -11,76 +11,76 @@
   "yandex": {
    "ok": true,
    "n": 293,
-   "sec": 18.5,
+   "sec": 17.2,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2122,
-   "sec": 101.2,
+   "n": 2104,
+   "sec": 86.5,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/java-razrabotchik-4590916/"
+   "final": "https://rabota.sber.ru/search/it-inzhener-4592320/"
   },
   "vk": {
    "ok": true,
    "n": 210,
-   "sec": 9.2,
+   "sec": 9.3,
    "link": 200,
-   "final": "https://team.vk.company/vacancy/55456/"
+   "final": "https://team.vk.company/vacancy/55810/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 18.3,
+   "sec": 13.6,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
    "n": 1811,
-   "sec": 45.7,
+   "sec": 41.4,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/719506009734774863"
+   "final": "https://job.mts.ru/vacancy/448439886521827410"
   },
   "tbank": {
    "ok": true,
    "n": 339,
-   "sec": 182.7,
+   "sec": 127.6,
    "link": 200,
-   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/01a08676-5dfb-7b0b-b849-894b86caf0ad/"
+   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/e4fd2707-ff0a-4d94-802d-3e3c3d75cd8a/"
   },
   "alfa": {
    "ok": true,
-   "n": 2034,
-   "sec": 68.7,
+   "n": 2032,
+   "sec": 64.8,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/moskva/client-service/spetsialist-po-rabote-s-premialnyimi-klientami-v-otdelenii-banka_17860"
+   "final": "https://job.alfabank.ru/vacancies/khabarovsk/remote-job/starshii-menedzher-po-razvitiiu-otnoshenii-s-korporativnyimi-klientami_40257"
   },
   "tochka": {
    "ok": true,
    "n": 22,
-   "sec": 5.4,
+   "sec": 4.9,
    "link": 200,
    "final": "https://hr.tochka.com/vacancies/catalog/specialist-po-uderzhaniju-i-rotacii/"
   },
   "rwb": {
    "ok": true,
    "n": 325,
-   "sec": 11.0,
+   "sec": 10.2,
    "link": 498
   },
   "x5": {
    "ok": true,
    "n": 557,
-   "sec": 9.1,
+   "sec": 10.6,
    "link": 200,
    "final": "https://rabota.x5.ru/vacancies/40a6d1f1-7df7-43b9-adbe-472a3b2206f5"
   },
   "lamoda": {
    "ok": true,
    "n": 158,
-   "sec": 3.9,
+   "sec": 3.3,
    "link": 200,
    "final": "https://job.lamoda.ru/vacancies/moskva/starshiy-konsultant-1-s-zup--3673"
   },
@@ -94,13 +94,13 @@
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 12.6,
+   "sec": 10.0,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
    "n": 49,
-   "sec": 17.9,
+   "sec": 16.2,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/25987"
@@ -108,7 +108,7 @@
   "gis": {
    "ok": true,
    "n": 70,
-   "sec": 103.4,
+   "sec": 102.8,
    "mode": "render",
    "link": 200,
    "final": "https://job.2gis.ru/vacancies/saless/760"
@@ -116,7 +116,7 @@
   "megafon": {
    "ok": true,
    "n": 298,
-   "sec": 252.2,
+   "sec": 244.0,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/kemerovo/biznes-napravlenia/menedzher-po-klientskomu-servisu-4865"

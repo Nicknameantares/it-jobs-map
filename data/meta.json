@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:56Z",
+ "updated": "2026-12-14T19:27Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,121 +10,121 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 293,
-   "sec": 17.2,
+   "n": 301,
+   "sec": 16.0,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2104,
-   "sec": 86.5,
+   "n": 2120,
+   "sec": 72.1,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/it-inzhener-4592320/"
+   "final": "https://rabota.sber.ru/search/stazher-ai-inzhener-4588656/"
   },
   "vk": {
    "ok": true,
-   "n": 210,
-   "sec": 9.3,
+   "n": 205,
+   "sec": 9.0,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55810/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 13.6,
+   "sec": 17.4,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 1811,
-   "sec": 41.4,
+   "n": 1783,
+   "sec": 39.0,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/448439886521827410"
+   "final": "https://job.mts.ru/vacancy/732884171940167767"
   },
   "tbank": {
    "ok": true,
-   "n": 339,
-   "sec": 127.6,
+   "n": 365,
+   "sec": 136.4,
    "link": 200,
-   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/e4fd2707-ff0a-4d94-802d-3e3c3d75cd8a/"
+   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/01a08676-5dfb-7b0b-b849-894b86caf0ad/"
   },
   "alfa": {
    "ok": true,
-   "n": 2032,
-   "sec": 64.8,
+   "n": 2023,
+   "sec": 54.4,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/khabarovsk/remote-job/starshii-menedzher-po-razvitiiu-otnoshenii-s-korporativnyimi-klientami_40257"
+   "final": "https://job.alfabank.ru/vacancies/moskva/central-office/nachalnik-gruppyi-kassirov_40278"
   },
   "tochka": {
    "ok": true,
-   "n": 22,
-   "sec": 4.9,
+   "n": 69,
+   "sec": 12.2,
    "link": 200,
-   "final": "https://hr.tochka.com/vacancies/catalog/specialist-po-uderzhaniju-i-rotacii/"
+   "final": "https://hr.tochka.com/vacancies/catalog/menedzher-po-prodazham-dejjstvujushhim-klientam-s-ehkspertizojj-v-marketplejjsakh/"
   },
   "rwb": {
    "ok": true,
-   "n": 325,
-   "sec": 10.2,
+   "n": 320,
+   "sec": 8.9,
    "link": 498
   },
   "x5": {
    "ok": true,
-   "n": 557,
-   "sec": 10.6,
+   "n": 558,
+   "sec": 9.1,
    "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/40a6d1f1-7df7-43b9-adbe-472a3b2206f5"
+   "final": "https://rabota.x5.ru/vacancies/8f417113-9f0d-44b1-8b9f-55095b936df4"
   },
   "lamoda": {
    "ok": true,
    "n": 158,
-   "sec": 3.3,
+   "sec": 3.1,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/moskva/starshiy-konsultant-1-s-zup--3673"
+   "final": "https://job.lamoda.ru/vacancies/moskva/prodavets-konsultant-vegas-kuntsevo--3675"
   },
   "lanit": {
    "ok": true,
    "n": 18,
-   "sec": 1.6,
+   "sec": 1.3,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3847"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 10.0,
+   "sec": 9.2,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
-   "n": 49,
-   "sec": 16.2,
+   "n": 45,
+   "sec": 17.3,
    "mode": "render",
    "link": 200,
-   "final": "https://careers.kaspersky.ru/vacancy/25987"
+   "final": "https://careers.kaspersky.ru/vacancy/25626"
   },
   "gis": {
    "ok": true,
-   "n": 70,
-   "sec": 102.8,
+   "n": 71,
+   "sec": 102.5,
    "mode": "render",
    "link": 200,
-   "final": "https://job.2gis.ru/vacancies/saless/760"
+   "final": "https://job.2gis.ru/vacancies/testing/762"
   },
   "megafon": {
    "ok": true,
    "n": 298,
-   "sec": 244.0,
+   "sec": 220.4,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/kemerovo/biznes-napravlenia/menedzher-po-klientskomu-servisu-4865"
   },
   "kontur": {
    "ok": true,
-   "n": 42,
-   "sec": 12.2,
+   "n": 41,
+   "sec": 10.5,
    "mode": "render",
    "link": 307
   }

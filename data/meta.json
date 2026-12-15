@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:27Z",
+ "updated": "2026-12-15T23:18Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,100 +10,98 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 301,
+   "n": 292,
    "sec": 16.0,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2120,
-   "sec": 72.1,
+   "n": 2177,
+   "sec": 100.6,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/stazher-ai-inzhener-4588656/"
+   "final": "https://rabota.sber.ru/search/starshiy-inzhener-po-soprovozhdeniyu-4592609/"
   },
   "vk": {
    "ok": true,
-   "n": 205,
-   "sec": 9.0,
+   "n": 210,
+   "sec": 10.0,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55810/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 17.4,
+   "sec": 17.5,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 1783,
-   "sec": 39.0,
+   "n": 1754,
+   "sec": 40.3,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/732884171940167767"
+   "final": "https://job.mts.ru/vacancy/699182098660982911"
   },
   "tbank": {
    "ok": true,
-   "n": 365,
-   "sec": 136.4,
+   "n": 330,
+   "sec": 105.4,
    "link": 200,
    "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/01a08676-5dfb-7b0b-b849-894b86caf0ad/"
   },
   "alfa": {
    "ok": true,
-   "n": 2023,
-   "sec": 54.4,
+   "n": 2005,
+   "sec": 54.2,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/moskva/central-office/nachalnik-gruppyi-kassirov_40278"
+   "final": "https://job.alfabank.ru/vacancies/moskva/remote-job/spetsialist-po-upravleniiu-proektami-adaptatsii-personala_40298"
   },
   "tochka": {
    "ok": true,
-   "n": 69,
-   "sec": 12.2,
+   "n": 68,
+   "sec": 7.9,
    "link": 200,
-   "final": "https://hr.tochka.com/vacancies/catalog/menedzher-po-prodazham-dejjstvujushhim-klientam-s-ehkspertizojj-v-marketplejjsakh/"
+   "final": "https://hr.tochka.com/vacancies/catalog/metodolog_platezhnyy/"
   },
   "rwb": {
    "ok": true,
    "n": 320,
-   "sec": 8.9,
+   "sec": 10.7,
    "link": 498
   },
   "x5": {
-   "ok": true,
-   "n": 558,
-   "sec": 9.1,
-   "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/8f417113-9f0d-44b1-8b9f-55095b936df4"
+   "ok": false,
+   "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
+   "stale_from": "2026-12-14T19:27Z"
   },
   "lamoda": {
    "ok": true,
-   "n": 158,
-   "sec": 3.1,
+   "n": 150,
+   "sec": 3.6,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/moskva/prodavets-konsultant-vegas-kuntsevo--3675"
+   "final": "https://job.lamoda.ru/vacancies/moskva/prodavets-konsultant-tts-krasnaya-presnya--3676"
   },
   "lanit": {
    "ok": true,
-   "n": 18,
-   "sec": 1.3,
+   "n": 17,
+   "sec": 1.4,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3847"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 9.2,
+   "sec": 9.7,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
-   "n": 45,
-   "sec": 17.3,
+   "n": 49,
+   "sec": 15.9,
    "mode": "render",
    "link": 200,
-   "final": "https://careers.kaspersky.ru/vacancy/25626"
+   "final": "https://careers.kaspersky.ru/vacancy/26092"
   },
   "gis": {
    "ok": true,
@@ -115,18 +113,19 @@
   },
   "megafon": {
    "ok": true,
-   "n": 298,
-   "sec": 220.4,
+   "n": 304,
+   "sec": 216.9,
    "mode": "render",
    "link": 200,
-   "final": "https://job.megafon.ru/vacancy/kemerovo/biznes-napravlenia/menedzher-po-klientskomu-servisu-4865"
+   "final": "https://job.megafon.ru/vacancy/moskva/biznes-napravlenia/produktovyj-marketolog-product-marketing-manager-pmm-4866"
   },
   "kontur": {
    "ok": true,
-   "n": 41,
-   "sec": 10.5,
+   "n": 40,
+   "sec": 10.6,
    "mode": "render",
-   "link": 307
+   "link": 200,
+   "final": "https://kontur.ru/career/vacancies/3728"
   }
  }
 }

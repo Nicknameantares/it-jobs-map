@@ -1,131 +1,131 @@
 {
- "updated": "2026-12-15T23:18Z",
+ "updated": "2026-12-16T14:38Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
   "mts": "scheme 0",
   "tochka": "scheme 0",
-  "tochka_lead": "single page (scheme 0)"
+  "tochka_lead": "no scheme worked"
  },
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 292,
-   "sec": 16.0,
+   "n": 291,
+   "sec": 19.4,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
    "n": 2177,
-   "sec": 100.6,
+   "sec": 90.2,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/starshiy-inzhener-po-soprovozhdeniyu-4592609/"
+   "final": "https://rabota.sber.ru/search/veduschiy-specialist-otdela-ekonomicheskoy-bezopasnosti-4593016/"
   },
   "vk": {
    "ok": true,
-   "n": 210,
-   "sec": 10.0,
+   "n": 208,
+   "sec": 11.3,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55810/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 17.5,
+   "sec": 15.5,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 1754,
-   "sec": 40.3,
+   "n": 1752,
+   "sec": 46.7,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/699182098660982911"
+   "final": "https://job.mts.ru/vacancy/739422250792386665"
   },
   "tbank": {
    "ok": true,
-   "n": 330,
-   "sec": 105.4,
+   "n": 307,
+   "sec": 104.9,
    "link": 200,
-   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/01a08676-5dfb-7b0b-b849-894b86caf0ad/"
+   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/e4fd2707-ff0a-4d94-802d-3e3c3d75cd8a/"
   },
   "alfa": {
    "ok": true,
-   "n": 2005,
-   "sec": 54.2,
+   "n": 2017,
+   "sec": 62.1,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/moskva/remote-job/spetsialist-po-upravleniiu-proektami-adaptatsii-personala_40298"
+   "final": "https://job.alfabank.ru/vacancies/tarusa/client-service/alfa-agent-nanoofisa_40333"
   },
   "tochka": {
    "ok": true,
-   "n": 68,
-   "sec": 7.9,
+   "n": 67,
+   "sec": 9.0,
    "link": 200,
-   "final": "https://hr.tochka.com/vacancies/catalog/metodolog_platezhnyy/"
+   "final": "https://hr.tochka.com/vacancies/catalog/senior-data-zhurnalist/"
   },
   "rwb": {
    "ok": true,
-   "n": 320,
-   "sec": 10.7,
+   "n": 315,
+   "sec": 17.0,
    "link": 498
   },
   "x5": {
-   "ok": false,
-   "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
-   "stale_from": "2026-12-14T19:27Z"
+   "ok": true,
+   "n": 572,
+   "sec": 9.2,
+   "link": "URLError(ConnectionResetError(104, 'Connection reset by peer'))"
   },
   "lamoda": {
    "ok": true,
-   "n": 150,
-   "sec": 3.6,
+   "n": 146,
+   "sec": 3.9,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/moskva/prodavets-konsultant-tts-krasnaya-presnya--3676"
+   "final": "https://job.lamoda.ru/vacancies/sofino/operator-sortirovki-sofino--3454"
   },
   "lanit": {
    "ok": true,
    "n": 17,
-   "sec": 1.4,
+   "sec": 1.8,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3847"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 9.7,
+   "sec": 11.3,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
-   "n": 49,
-   "sec": 15.9,
+   "n": 52,
+   "sec": 34.6,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/26092"
   },
   "gis": {
    "ok": true,
-   "n": 71,
-   "sec": 102.5,
+   "n": 72,
+   "sec": 103.5,
    "mode": "render",
    "link": 200,
-   "final": "https://job.2gis.ru/vacancies/testing/762"
+   "final": "https://job.2gis.ru/vacancies/marketing/764"
   },
   "megafon": {
    "ok": true,
-   "n": 304,
-   "sec": 216.9,
+   "n": 294,
+   "sec": 253.2,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/moskva/biznes-napravlenia/produktovyj-marketolog-product-marketing-manager-pmm-4866"
   },
   "kontur": {
    "ok": true,
-   "n": 40,
-   "sec": 10.6,
+   "n": 43,
+   "sec": 12.0,
    "mode": "render",
-   "link": 200,
-   "final": "https://kontur.ru/career/vacancies/3728"
+   "link": 307
   }
  }
 }

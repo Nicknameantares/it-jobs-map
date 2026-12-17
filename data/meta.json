@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:38Z",
+ "updated": "2026-12-17T10:02Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,120 +10,121 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 291,
-   "sec": 19.4,
+   "n": 295,
+   "sec": 14.3,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2177,
-   "sec": 90.2,
+   "n": 2169,
+   "sec": 68.0,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/veduschiy-specialist-otdela-ekonomicheskoy-bezopasnosti-4593016/"
+   "final": "https://rabota.sber.ru/search/starshiy-menedzher-po-rabote-s-klientami-4539127/"
   },
   "vk": {
    "ok": true,
-   "n": 208,
-   "sec": 11.3,
+   "n": 210,
+   "sec": 8.5,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55810/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 15.5,
+   "sec": 11.6,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 1752,
-   "sec": 46.7,
+   "n": 1743,
+   "sec": 41.1,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/739422250792386665"
+   "final": "https://job.mts.ru/vacancy/740140715459218636"
   },
   "tbank": {
    "ok": true,
-   "n": 307,
-   "sec": 104.9,
+   "n": 292,
+   "sec": 117.5,
    "link": 200,
-   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/e4fd2707-ff0a-4d94-802d-3e3c3d75cd8a/"
+   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/01a08676-5dfb-7b0b-b849-894b86caf0ad/"
   },
   "alfa": {
    "ok": true,
-   "n": 2017,
-   "sec": 62.1,
+   "n": 2020,
+   "sec": 48.1,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/tarusa/client-service/alfa-agent-nanoofisa_40333"
+   "final": "https://job.alfabank.ru/vacancies/sankt-peterburg/client-service/menedzher-priamyikh-prodazh_40346"
   },
   "tochka": {
    "ok": true,
-   "n": 67,
-   "sec": 9.0,
+   "n": 68,
+   "sec": 6.5,
    "link": 200,
-   "final": "https://hr.tochka.com/vacancies/catalog/senior-data-zhurnalist/"
+   "final": "https://hr.tochka.com/vacancies/catalog/produktovyjj-analitik/"
   },
   "rwb": {
    "ok": true,
-   "n": 315,
-   "sec": 17.0,
+   "n": 313,
+   "sec": 9.1,
    "link": 498
   },
   "x5": {
    "ok": true,
-   "n": 572,
-   "sec": 9.2,
-   "link": "URLError(ConnectionResetError(104, 'Connection reset by peer'))"
+   "n": 574,
+   "sec": 17.7,
+   "link": 200,
+   "final": "https://rabota.x5.ru/vacancies/17aa6226-af1d-4c94-bb71-f7ffafbaf1e9"
   },
   "lamoda": {
    "ok": true,
-   "n": 146,
-   "sec": 3.9,
+   "n": 151,
+   "sec": 3.0,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/sofino/operator-sortirovki-sofino--3454"
+   "final": "https://job.lamoda.ru/vacancies/moskva/kassir-tts-krasnaya-presnya--3682"
   },
   "lanit": {
    "ok": true,
    "n": 17,
-   "sec": 1.8,
+   "sec": 1.2,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3847"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 11.3,
+   "sec": 9.4,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
    "n": 52,
-   "sec": 34.6,
+   "sec": 18.1,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/26092"
   },
   "gis": {
    "ok": true,
-   "n": 72,
-   "sec": 103.5,
+   "n": 70,
+   "sec": 103.3,
    "mode": "render",
    "link": 200,
-   "final": "https://job.2gis.ru/vacancies/marketing/764"
+   "final": "https://job.2gis.ru/vacancies/development/766"
   },
   "megafon": {
    "ok": true,
    "n": 294,
-   "sec": 253.2,
+   "sec": 230.3,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/moskva/biznes-napravlenia/produktovyj-marketolog-product-marketing-manager-pmm-4866"
   },
   "kontur": {
    "ok": true,
-   "n": 43,
-   "sec": 12.0,
+   "n": 41,
+   "sec": 10.9,
    "mode": "render",
    "link": 307
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:02Z",
+ "updated": "2026-12-18T09:48Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,79 +10,79 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 295,
-   "sec": 14.3,
+   "n": 296,
+   "sec": 14.7,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2169,
-   "sec": 68.0,
+   "n": 2143,
+   "sec": 62.8,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/starshiy-menedzher-po-rabote-s-klientami-4539127/"
+   "final": "https://rabota.sber.ru/search/starshiy-klientskiy-menedzher-4254299/"
   },
   "vk": {
    "ok": true,
-   "n": 210,
-   "sec": 8.5,
+   "n": 204,
+   "sec": 8.2,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55810/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 11.6,
+   "sec": 12.0,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 1743,
-   "sec": 41.1,
+   "n": 1712,
+   "sec": 39.6,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/740140715459218636"
+   "final": "https://job.mts.ru/vacancy/740502904351228187"
   },
   "tbank": {
    "ok": true,
-   "n": 292,
-   "sec": 117.5,
+   "n": 307,
+   "sec": 167.2,
    "link": 200,
-   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/01a08676-5dfb-7b0b-b849-894b86caf0ad/"
+   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/019eb617-3299-70fd-8e8f-7949cd69cd77/"
   },
   "alfa": {
    "ok": true,
-   "n": 2020,
-   "sec": 48.1,
+   "n": 2019,
+   "sec": 45.1,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/sankt-peterburg/client-service/menedzher-priamyikh-prodazh_40346"
+   "final": "https://job.alfabank.ru/vacancies/sankt-peterburg/client-service/menedzher-priamyikh-prodazh_40358"
   },
   "tochka": {
    "ok": true,
-   "n": 68,
-   "sec": 6.5,
+   "n": 70,
+   "sec": 7.4,
    "link": 200,
-   "final": "https://hr.tochka.com/vacancies/catalog/produktovyjj-analitik/"
+   "final": "https://hr.tochka.com/vacancies/catalog/analyticscore/"
   },
   "rwb": {
    "ok": true,
-   "n": 313,
-   "sec": 9.1,
+   "n": 305,
+   "sec": 8.9,
    "link": 498
   },
   "x5": {
    "ok": true,
-   "n": 574,
-   "sec": 17.7,
+   "n": 587,
+   "sec": 20.4,
    "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/17aa6226-af1d-4c94-bb71-f7ffafbaf1e9"
+   "final": "https://rabota.x5.ru/vacancies/3b04dee8-3b50-4068-ac76-72cd0ed279b6"
   },
   "lamoda": {
    "ok": true,
-   "n": 151,
-   "sec": 3.0,
+   "n": 155,
+   "sec": 3.1,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/moskva/kassir-tts-krasnaya-presnya--3682"
+   "final": "https://job.lamoda.ru/vacancies/moskva/spetsialist-po-podderzhke-partnerov--3687"
   },
   "lanit": {
    "ok": true,
@@ -94,39 +94,37 @@
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 9.4,
+   "sec": 20.7,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
-   "n": 52,
-   "sec": 18.1,
+   "n": 51,
+   "sec": 17.8,
    "mode": "render",
    "link": 200,
-   "final": "https://careers.kaspersky.ru/vacancy/26092"
+   "final": "https://careers.kaspersky.ru/vacancy/26206"
   },
   "gis": {
    "ok": true,
-   "n": 70,
-   "sec": 103.3,
+   "n": 59,
+   "sec": 12.0,
    "mode": "render",
    "link": 200,
-   "final": "https://job.2gis.ru/vacancies/development/766"
+   "final": "https://job.2gis.ru/vacancies/marketing/768"
   },
   "megafon": {
    "ok": true,
-   "n": 294,
-   "sec": 230.3,
+   "n": 298,
+   "sec": 224.1,
    "mode": "render",
    "link": 200,
-   "final": "https://job.megafon.ru/vacancy/moskva/biznes-napravlenia/produktovyj-marketolog-product-marketing-manager-pmm-4866"
+   "final": "https://job.megafon.ru/vacancy/moskva/it-reshenia/devops-inzhener-vnedreniya-analiticheskih-platform-4867"
   },
   "kontur": {
-   "ok": true,
-   "n": 41,
-   "sec": 10.9,
-   "mode": "render",
-   "link": 307
+   "ok": false,
+   "error": "TimeoutError('Page.goto: Timeout 60000ms exceeded.\\nCall log:\\nnavigating to \"https://kontur.ru/career/vacancies\", waiting until \"domcontentloaded\"\\n')",
+   "stale_from": "2026-12-17T10:02Z"
   }
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:35Z",
+ "updated": "2026-12-21T10:48Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,119 +10,121 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 296,
-   "sec": 16.5,
+   "n": 294,
+   "sec": 19.5,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2115,
-   "sec": 95.0,
+   "n": 2076,
+   "sec": 123.1,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/rukovoditel-napravleniya-stranovoy-menedzher-4593474/"
+   "final": "https://rabota.sber.ru/search/glavnyy-ekonomist-po-msfo-4593075/"
   },
   "vk": {
    "ok": true,
-   "n": 209,
-   "sec": 10.0,
+   "n": 208,
+   "sec": 11.8,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55810/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 13.1,
+   "sec": 16.3,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 1704,
-   "sec": 44.4,
+   "n": 1687,
+   "sec": 45.5,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/737278144158892114"
+   "final": "https://job.mts.ru/vacancy/730045456117137528"
   },
   "tbank": {
    "ok": true,
-   "n": 312,
-   "sec": 93.6,
+   "n": 310,
+   "sec": 77.9,
    "link": 200,
-   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel/019eb617-3299-70fd-8e8f-7949cd69cd77/"
+   "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel-v-t-bank-biznes/9b063d21-7ee7-477e-8199-ad086b395fed/"
   },
   "alfa": {
    "ok": true,
-   "n": 2018,
-   "sec": 56.8,
+   "n": 2007,
+   "sec": 65.1,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/izhevsk/remote-job/alfa-agent_40362"
+   "final": "https://job.alfabank.ru/vacancies/moskva/remote-job/rukovoditel-napravleniia-po-razvitiiu-kommunikatsii_40369"
   },
   "tochka": {
    "ok": true,
    "n": 70,
-   "sec": 7.8,
+   "sec": 9.9,
    "link": 200,
-   "final": "https://hr.tochka.com/vacancies/catalog/analyticscore/"
+   "final": "https://hr.tochka.com/vacancies/catalog/ux-redaktor/"
   },
   "rwb": {
    "ok": true,
-   "n": 304,
-   "sec": 9.0,
+   "n": 302,
+   "sec": 11.8,
    "link": 498
   },
   "x5": {
-   "ok": false,
-   "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
-   "stale_from": "2026-12-18T09:48Z"
+   "ok": true,
+   "n": 572,
+   "sec": 20.8,
+   "link": 200,
+   "final": "https://rabota.x5.ru/vacancies/92a97ce6-f8c3-49dd-91f7-039e01895a12"
   },
   "lamoda": {
    "ok": true,
-   "n": 157,
-   "sec": 3.1,
+   "n": 153,
+   "sec": 3.6,
    "link": 200,
    "final": "https://job.lamoda.ru/vacancies/bykovo/spetsialist-po-obucheniyu-i-adaptatsii--3689"
   },
   "lanit": {
    "ok": true,
    "n": 15,
-   "sec": 1.2,
+   "sec": 1.9,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3847"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 18.6,
+   "sec": 17.3,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
-   "n": 52,
-   "sec": 18.5,
+   "n": 50,
+   "sec": 18.9,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/26092"
   },
   "gis": {
    "ok": true,
-   "n": 68,
-   "sec": 102.9,
+   "n": 65,
+   "sec": 103.0,
    "mode": "render",
    "link": 200,
    "final": "https://job.2gis.ru/vacancies/marketing/768"
   },
   "megafon": {
    "ok": true,
-   "n": 300,
-   "sec": 228.2,
+   "n": 305,
+   "sec": 252.9,
    "mode": "render",
    "link": 200,
-   "final": "https://job.megafon.ru/vacancy/moskva/biznes-napravlenia/direktor-po-razvitiyu-telekom-produktov-i-besprovodnyh-reshenij-4868"
+   "final": "https://job.megafon.ru/vacancy/krasnoarsk/set/inzhener-po-ekspluatatsii-bazovyh-stantsij-i-antenno-machtovyh-sooruzhenij-4870"
   },
   "kontur": {
    "ok": true,
    "n": 41,
-   "sec": 11.0,
+   "sec": 12.2,
    "mode": "render",
    "link": 307
   }

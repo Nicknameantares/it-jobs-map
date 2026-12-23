@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:25Z",
+ "updated": "2026-12-23T10:14Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,103 +10,105 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 285,
-   "sec": 15.5,
+   "n": 276,
+   "sec": 12.5,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2117,
-   "sec": 86.3,
+   "n": 2105,
+   "sec": 105.1,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/rukovoditel-napravleniya-marketinga-private-banking-4586085/"
+   "final": "https://rabota.sber.ru/search/menedzher-po-prodazhe-zarplatnyh-proektov-4593960/"
   },
   "vk": {
    "ok": true,
-   "n": 212,
-   "sec": 11.1,
+   "n": 210,
+   "sec": 9.6,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55456/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 11.9,
+   "sec": 11.5,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 1667,
-   "sec": 37.2,
+   "n": 1663,
+   "sec": 168.7,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/448394588479029353"
+   "final": "https://job.mts.ru/vacancy/734681009232019573"
   },
   "tbank": {
    "ok": true,
-   "n": 352,
-   "sec": 82.1,
+   "n": 328,
+   "sec": 74.7,
    "link": 200,
    "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel-v-t-bank-biznes/9b063d21-7ee7-477e-8199-ad086b395fed/"
   },
   "alfa": {
    "ok": true,
-   "n": 2004,
-   "sec": 47.4,
+   "n": 2017,
+   "sec": 48.6,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/moskva/remote-job/glavnyii-razrabotchik-(data-engineer)_40386"
+   "final": "https://job.alfabank.ru/vacancies/krasnoiarsk/central-office/glavnyii-menedzher-po-rabote-s-klientami-srednego-biznesa-po-napravleniiu-ved_40418"
   },
   "tochka": {
    "ok": true,
    "n": 73,
-   "sec": 8.6,
+   "sec": 6.7,
    "link": 200,
-   "final": "https://hr.tochka.com/vacancies/catalog/ux-redaktor/"
+   "final": "https://hr.tochka.com/vacancies/catalog/senior-data-zhurnalist/"
   },
   "rwb": {
    "ok": true,
-   "n": 292,
-   "sec": 8.3,
+   "n": 287,
+   "sec": 8.2,
    "link": 498
   },
   "x5": {
-   "ok": false,
-   "error": "URLError(ConnectionResetError(104, 'Connection reset by peer'))",
-   "stale_from": "2026-12-21T10:48Z"
+   "ok": true,
+   "n": 544,
+   "sec": 23.9,
+   "link": 200,
+   "final": "https://rabota.x5.ru/vacancies/d6dac9f7-8a0a-4ea6-80df-6d8e39709fb4"
   },
   "lamoda": {
    "ok": true,
-   "n": 142,
-   "sec": 2.9,
+   "n": 136,
+   "sec": 2.7,
    "link": 200,
    "final": "https://job.lamoda.ru/vacancies/bykovo/spetsialist-po-obucheniyu-i-adaptatsii--3689"
   },
   "lanit": {
    "ok": true,
    "n": 16,
-   "sec": 1.1,
+   "sec": 1.2,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3855"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 19.5,
+   "sec": 22.3,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
-   "n": 50,
-   "sec": 17.8,
+   "n": 48,
+   "sec": 15.7,
    "mode": "render",
    "link": 200,
-   "final": "https://careers.kaspersky.ru/vacancy/26092"
+   "final": "https://careers.kaspersky.ru/vacancy/26142"
   },
   "gis": {
    "ok": true,
-   "n": 65,
-   "sec": 103.2,
+   "n": 64,
+   "sec": 103.4,
    "mode": "render",
    "link": 200,
    "final": "https://job.2gis.ru/vacancies/marketing/768"
@@ -114,15 +116,15 @@
   "megafon": {
    "ok": true,
    "n": 301,
-   "sec": 232.7,
+   "sec": 252.5,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/moskva/podderzka-biznesa/upravlyayushchij-direktor-po-analitike-i-effektivnosti-kommercheskogo-bloka-4872"
   },
   "kontur": {
    "ok": true,
-   "n": 44,
-   "sec": 10.5,
+   "n": 42,
+   "sec": 10.4,
    "mode": "render",
    "link": 307
   }

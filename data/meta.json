@@ -1,130 +1,130 @@
 {
- "updated": "2026-12-23T10:14Z",
+ "updated": "2026-12-24T10:37Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
   "mts": "scheme 0",
   "tochka": "scheme 0",
-  "tochka_lead": "no scheme worked"
+  "tochka_lead": "single page (scheme 0)"
  },
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 276,
-   "sec": 12.5,
+   "n": 266,
+   "sec": 15.5,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2105,
-   "sec": 105.1,
+   "n": 2077,
+   "sec": 83.7,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/menedzher-po-prodazhe-zarplatnyh-proektov-4593960/"
+   "final": "https://rabota.sber.ru/search/starshiy-menedzher-po-rabote-s-klientami-4406659/"
   },
   "vk": {
    "ok": true,
-   "n": 210,
-   "sec": 9.6,
+   "n": 208,
+   "sec": 10.8,
    "link": 200,
-   "final": "https://team.vk.company/vacancy/55456/"
+   "final": "https://team.vk.company/vacancy/55524/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 11.5,
+   "sec": 16.9,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 1663,
-   "sec": 168.7,
+   "n": 1682,
+   "sec": 52.4,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/734681009232019573"
+   "final": "https://job.mts.ru/vacancy/448409688275419233"
   },
   "tbank": {
    "ok": true,
-   "n": 328,
-   "sec": 74.7,
+   "n": 321,
+   "sec": 98.5,
    "link": 200,
    "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel-v-t-bank-biznes/9b063d21-7ee7-477e-8199-ad086b395fed/"
   },
   "alfa": {
    "ok": true,
-   "n": 2017,
-   "sec": 48.6,
+   "n": 2019,
+   "sec": 65.3,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/krasnoiarsk/central-office/glavnyii-menedzher-po-rabote-s-klientami-srednego-biznesa-po-napravleniiu-ved_40418"
+   "final": "https://job.alfabank.ru/vacancies/moskva/central-office/nachalnik-gruppyi-kassirov_40278"
   },
   "tochka": {
    "ok": true,
-   "n": 73,
-   "sec": 6.7,
+   "n": 75,
+   "sec": 9.5,
    "link": 200,
-   "final": "https://hr.tochka.com/vacancies/catalog/senior-data-zhurnalist/"
+   "final": "https://hr.tochka.com/vacancies/catalog/kommunikacionnyjj-strateg/"
   },
   "rwb": {
    "ok": true,
-   "n": 287,
-   "sec": 8.2,
+   "n": 282,
+   "sec": 9.7,
    "link": 498
   },
   "x5": {
    "ok": true,
    "n": 544,
-   "sec": 23.9,
+   "sec": 9.1,
    "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/d6dac9f7-8a0a-4ea6-80df-6d8e39709fb4"
+   "final": "https://rabota.x5.ru/vacancies/b04548a6-014f-47a1-b569-dc54db704565"
   },
   "lamoda": {
    "ok": true,
-   "n": 136,
-   "sec": 2.7,
+   "n": 133,
+   "sec": 3.3,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/bykovo/spetsialist-po-obucheniyu-i-adaptatsii--3689"
+   "final": "https://job.lamoda.ru/vacancies/murmansk/prodavets-konsultant-tts-murmansk-moll--3690"
   },
   "lanit": {
    "ok": true,
-   "n": 16,
-   "sec": 1.2,
+   "n": 15,
+   "sec": 1.5,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3855"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 22.3,
+   "sec": 23.5,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
    "n": 48,
-   "sec": 15.7,
+   "sec": 20.6,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/26142"
   },
   "gis": {
    "ok": true,
-   "n": 64,
-   "sec": 103.4,
+   "n": 66,
+   "sec": 103.1,
    "mode": "render",
    "link": 200,
-   "final": "https://job.2gis.ru/vacancies/marketing/768"
+   "final": "https://job.2gis.ru/vacancies/infrastructure_administration/770"
   },
   "megafon": {
    "ok": true,
-   "n": 301,
-   "sec": 252.5,
+   "n": 305,
+   "sec": 256.4,
    "mode": "render",
    "link": 200,
-   "final": "https://job.megafon.ru/vacancy/moskva/podderzka-biznesa/upravlyayushchij-direktor-po-analitike-i-effektivnosti-kommercheskogo-bloka-4872"
+   "final": "https://job.megafon.ru/vacancy/moskva/set/starshij-spetsialist-po-kapitalnomu-stroitelstvu-4874"
   },
   "kontur": {
    "ok": true,
    "n": 42,
-   "sec": 10.4,
+   "sec": 12.8,
    "mode": "render",
    "link": 307
   }

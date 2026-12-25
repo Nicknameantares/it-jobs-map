@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:37Z",
+ "updated": "2026-12-25T10:42Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,83 +10,83 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 266,
-   "sec": 15.5,
+   "n": 276,
+   "sec": 14.6,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 2077,
-   "sec": 83.7,
+   "n": 2064,
+   "sec": 85.8,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/starshiy-menedzher-po-rabote-s-klientami-4406659/"
+   "final": "https://rabota.sber.ru/search/fitnes-trener-trenazhernogo-zala-4594612/"
   },
   "vk": {
    "ok": true,
-   "n": 208,
-   "sec": 10.8,
+   "n": 204,
+   "sec": 9.8,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55524/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 16.9,
+   "sec": 13.6,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 1682,
-   "sec": 52.4,
+   "n": 1686,
+   "sec": 40.5,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/448409688275419233"
+   "final": "https://job.mts.ru/vacancy/696751071099355224"
   },
   "tbank": {
    "ok": true,
-   "n": 321,
-   "sec": 98.5,
+   "n": 308,
+   "sec": 75.3,
    "link": 200,
    "final": "https://www.tbank.ru/career/service/vacancy/moscow/predstavitel-v-t-bank-biznes/9b063d21-7ee7-477e-8199-ad086b395fed/"
   },
   "alfa": {
    "ok": true,
    "n": 2019,
-   "sec": 65.3,
+   "sec": 57.2,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/moskva/central-office/nachalnik-gruppyi-kassirov_40278"
+   "final": "https://job.alfabank.ru/vacancies/penza/client-service/menedzher_40456"
   },
   "tochka": {
    "ok": true,
    "n": 75,
-   "sec": 9.5,
+   "sec": 7.9,
    "link": 200,
    "final": "https://hr.tochka.com/vacancies/catalog/kommunikacionnyjj-strateg/"
   },
   "rwb": {
    "ok": true,
-   "n": 282,
-   "sec": 9.7,
+   "n": 266,
+   "sec": 9.3,
    "link": 498
   },
   "x5": {
    "ok": true,
-   "n": 544,
-   "sec": 9.1,
+   "n": 535,
+   "sec": 9.0,
    "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/b04548a6-014f-47a1-b569-dc54db704565"
+   "final": "https://rabota.x5.ru/vacancies/c341dcc2-3638-4ac8-aca8-b50f5fa14993"
   },
   "lamoda": {
    "ok": true,
-   "n": 133,
-   "sec": 3.3,
+   "n": 128,
+   "sec": 3.8,
    "link": 200,
-   "final": "https://job.lamoda.ru/vacancies/murmansk/prodavets-konsultant-tts-murmansk-moll--3690"
+   "final": "https://job.lamoda.ru/vacancies/moskva/spetsialist-po-soprovozhdeniyu-torgovykh-obyektov--3693"
   },
   "lanit": {
    "ok": true,
-   "n": 15,
+   "n": 14,
    "sec": 1.5,
    "link": 200,
    "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3855"
@@ -94,37 +94,37 @@
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 23.5,
+   "sec": 15.2,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
-   "n": 48,
-   "sec": 20.6,
+   "n": 50,
+   "sec": 18.2,
    "mode": "render",
    "link": 200,
    "final": "https://careers.kaspersky.ru/vacancy/26142"
   },
   "gis": {
    "ok": true,
-   "n": 66,
-   "sec": 103.1,
+   "n": 44,
+   "sec": 9.8,
    "mode": "render",
    "link": 200,
-   "final": "https://job.2gis.ru/vacancies/infrastructure_administration/770"
+   "final": "https://job.2gis.ru/vacancies/project_management/772"
   },
   "megafon": {
    "ok": true,
    "n": 305,
-   "sec": 256.4,
+   "sec": 256.5,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/moskva/set/starshij-spetsialist-po-kapitalnomu-stroitelstvu-4874"
   },
   "kontur": {
    "ok": true,
-   "n": 42,
-   "sec": 12.8,
+   "n": 40,
+   "sec": 12.3,
    "mode": "render",
    "link": 307
   }

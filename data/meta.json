@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:56Z",
+ "updated": "2026-12-31T11:08Z",
  "paging": {
   "sber": "scheme 0",
   "ozon": "single page (scheme 9)",
@@ -10,105 +10,103 @@
  "sources": {
   "yandex": {
    "ok": true,
-   "n": 276,
+   "n": 277,
    "sec": 12.3,
    "link": 200,
    "final": "https://yandex.ru/jobs/vacancies/multitrack-_-noviy-format-nayma-dlya-opitnih-bekenderov-15322"
   },
   "sber": {
    "ok": true,
-   "n": 1931,
-   "sec": 75.4,
+   "n": 1872,
+   "sec": 65.6,
    "link": 200,
-   "final": "https://rabota.sber.ru/search/voditel-inkassator-4595099/"
+   "final": "https://rabota.sber.ru/search/senior-qa-engineer-ai-agents-platform-4594471/"
   },
   "vk": {
    "ok": true,
-   "n": 194,
-   "sec": 8.2,
+   "n": 193,
+   "sec": 8.1,
    "link": 200,
    "final": "https://team.vk.company/vacancy/55524/"
   },
   "ozon": {
    "ok": true,
    "n": 20,
-   "sec": 12.0,
+   "sec": 13.3,
    "link": 200,
    "final": "https://hh.ru/vacancy/136849808"
   },
   "mts": {
    "ok": true,
-   "n": 1537,
-   "sec": 33.5,
+   "n": 1434,
+   "sec": 30.0,
    "link": 200,
-   "final": "https://job.mts.ru/vacancy/693851976001126478"
+   "final": "https://job.mts.ru/vacancy/744193682692898923"
   },
   "tbank": {
    "ok": true,
-   "n": 251,
-   "sec": 62.1,
+   "n": 255,
+   "sec": 58.8,
    "link": 200,
-   "final": "https://www.tbank.ru/career/back-office/vacancy/moscow/menedzher-po-lizingu-korporativnogo-biznesa/f098e699-8c0e-4795-9319-b7d327dc580d/"
+   "final": "https://www.tbank.ru/career/back-office/vacancy/moscow/ispolnitel-po-poisku-i-vzyskaniu-avtomobiley/ba162b88-658a-41da-80f6-57d311bdc503/"
   },
   "alfa": {
    "ok": true,
-   "n": 2016,
-   "sec": 48.6,
+   "n": 2014,
+   "sec": 49.1,
    "link": 200,
-   "final": "https://job.alfabank.ru/vacancies/riazan/client-service/vedushchii-menedzher-po-rabote-s-iuridicheskimi-litsami_40502"
+   "final": "https://job.alfabank.ru/vacancies/ivanovo/client-service/glavnyii-menedzher-po-resheniiam-dlia-partnerov_40503"
   },
   "tochka": {
    "ok": true,
    "n": 70,
-   "sec": 7.7,
+   "sec": 6.9,
    "link": 200,
    "final": "https://hr.tochka.com/vacancies/catalog/menedzher-po-prodazham-vyezdnye-vstrechi-novosibirsk/"
   },
   "rwb": {
    "ok": true,
    "n": 251,
-   "sec": 8.1,
+   "sec": 7.9,
    "link": 498
   },
   "x5": {
    "ok": true,
-   "n": 515,
-   "sec": 7.4,
+   "n": 512,
+   "sec": 7.3,
    "link": 200,
-   "final": "https://rabota.x5.ru/vacancies/3288f2f2-7985-4e5e-afc9-9c03caa4fa81"
+   "final": "https://rabota.x5.ru/vacancies/6b6356c1-3e35-469c-bfd7-4ac09a599404"
   },
   "lamoda": {
    "ok": true,
-   "n": 126,
-   "sec": 3.0,
+   "n": 125,
+   "sec": 2.9,
    "link": 200,
    "final": "https://job.lamoda.ru/vacancies/moskva/spetsialist-po-soprovozhdeniyu-torgovykh-obyektov--3693"
   },
   "lanit": {
-   "ok": true,
-   "n": 14,
-   "sec": 1.2,
-   "link": 200,
-   "final": "https://job.lanit.ru/Pages/vacancy.aspx?ItemId=3855"
+   "ok": false,
+   "error": "TimeoutError('The read operation timed out')",
+   "stale_from": "2026-12-30T10:56Z"
   },
   "avito": {
    "ok": true,
    "n": 0,
-   "sec": 16.5,
+   "sec": 17.0,
    "mode": "render"
   },
   "kaspersky": {
    "ok": true,
-   "n": 29,
-   "sec": 13.0,
+   "n": 9,
+   "sec": 12.3,
    "mode": "render",
    "link": 200,
-   "final": "https://careers.kaspersky.ru/vacancy/26038"
+   "final": "https://careers.kaspersky.ru/vacancy/26153"
   },
   "gis": {
    "ok": true,
-   "n": 60,
-   "sec": 102.7,
+   "n": 61,
+   "sec": 103.2,
    "mode": "render",
    "link": 200,
    "final": "https://job.2gis.ru/vacancies/saless/783"
@@ -116,15 +114,15 @@
   "megafon": {
    "ok": true,
    "n": 294,
-   "sec": 241.7,
+   "sec": 244.5,
    "mode": "render",
    "link": 200,
    "final": "https://job.megafon.ru/vacancy/moskva/biznes-napravlenia/produktovyj-analitik-4877"
   },
   "kontur": {
    "ok": true,
-   "n": 18,
-   "sec": 10.7,
+   "n": 16,
+   "sec": 10.8,
    "mode": "render",
    "link": 307
   }
